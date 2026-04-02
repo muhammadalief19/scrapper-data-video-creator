@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Celery + Redis (needed for the later `setup-celery-redis` step)
+celery
+redis
+python-dotenv
+
+# MySQL persistence (repository + upsert)
+SQLAlchemy
+PyMySQL
+
